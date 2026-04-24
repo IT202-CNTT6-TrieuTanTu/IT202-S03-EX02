@@ -1,0 +1,18 @@
+USE dtb_s03;
+
+CREATE TABLE SHIPPERS (
+ShipperID INT PRIMARY KEY AUTO_INCREMENT,
+ShipperName VARCHAR(255),
+PHONE VARCHAR(20)
+);
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Giao Hàng Nhanh', '0901234567');
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Viettel Post', '19008095');
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES 
+('Giao Hàng Nhanh', '0901234567'),
+('Viettel Post', '19008095');
